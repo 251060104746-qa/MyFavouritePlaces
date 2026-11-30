@@ -1,82 +1,35 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Favorite Places to Visit</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travel Notes | Home</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <header>
-        <h1>My Favorite Places to Visit</h1>
-        <p>Discover three beautiful destinations that I would love to explore.</p>
-    </header>
-
-    <main>
-        <section>
-            <h2>Why I Love Traveling</h2>
-            <p>
-                Traveling allows me to discover new cultures, enjoy beautiful
-                landscapes, and create unforgettable memories. Here are three
-                places that I find fascinating.
-            </p>
-        </section>
-
-        <section>
-            <h2>Three Destinations on My Travel List</h2>
-
-            <ul>
-                <li>Da Nang, Vietnam</li>
-                <li>Kyoto, Japan</li>
-                <li>Paris, France</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Da Nang, Vietnam</h2>
-            <img src="https://images.unsplash.com/photo-1559592413-7cec4d0cae6b?auto=format&fit=crop&w=800&q=80"
-                 alt="A beautiful mountain and natural landscape in Vietnam">
-            <p>
-                Da Nang is a beautiful coastal city with beaches, mountains,
-                and delicious local food.
-            </p>
-        </section>
-
-        <section>
-            <h2>Kyoto, Japan</h2>
-            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80"
-                 alt="Traditional Japanese architecture surrounded by greenery">
-            <p>
-                Kyoto is famous for its traditional temples, peaceful gardens,
-                and Japanese culture.
-            </p>
-        </section>
-
-        <section>
-            <h2>Paris, France</h2>
-            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80"
-                 alt="The Eiffel Tower in Paris viewed across the city">
-            <p>
-                Paris is known for its beautiful architecture, art,
-                museums, and romantic atmosphere.
-            </p>
-        </section>
-
-        <section>
-            <h2>Learn More</h2>
-            <p>
-                You can learn more about traveling around the world at
-                <a href="https://www.nationalgeographic.com/travel">
-                    National Geographic Travel
-                </a>.
-            </p>
-        </section>
-    </main>
-
-    <footer>
-        <p>Created by a student learning HTML5.</p>
-    </footer>
-
+  <a class="skip-link" href="#main">Skip to Main Content</a>
+  <header><h1>Travel Notes</h1><p>A small collection of places I dream of exploring</p></header>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a><a href="danang.html">Da Nang</a><a href="kyoto-paris.html">Kyoto &amp; Paris</a>
+  </nav>
+  <main id="main">
+    <h2>Places on my travel list</h2>
+    <p>Travel inspires me to learn about cultures, see landscapes, and try new experiences. These pages introduce three destinations I hope to visit.</p>
+    <div class="grid">
+      <section class="card">
+        <h2>Da Nang, Vietnam</h2>
+        <img src="https://images.unsplash.com/photo-1559592413-7cec4d0cae6b?auto=format&fit=crop&w=1000&q=80" alt="Mountain landscape in Vietnam">
+        <p>Coastal scenery, local food, and a relaxed city atmosphere.</p><p><a href="danang.html">Explore Da Nang</a></p>
+      </section>
+      <section class="card">
+        <h2>Kyoto and Paris</h2>
+        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=80" alt="Traditional Japanese temple surrounded by greenery">
+        <p>Historic architecture, gardens, art, and memorable streets.</p><p><a href="kyoto-paris.html">Explore Kyoto and Paris</a></p>
+      </section>
+    </div>
+    <h2>My travel goals</h2>
+    <ul><li>Learn about local traditions</li><li>Photograph beautiful scenery</li><li>Try regional food</li></ul>
+  </main>
+  <footer><p>Travel Notes · A student HTML and CSS project</p></footer>
 </body>
 </html>
